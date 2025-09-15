@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>흔들리는 오타쿠의 밤 - 90년대 레트로 아니메</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+    
+    <header class="retro-header">
+        <div class="neon-border">
+            <h1 class="main-title">
+                <span class="glitch" data-text="흔들리는 오타쿠의 밤">흔들리는 오타쿠의 밤</span>
+            </h1>
+            <p class="subtitle">90년대 레트로 아니메 월드에 오신 것을 환영합니다!</p>
+        </div>
+    </header>
+
+    <main class="retro-main">
+        <section class="anime-showcase">
+            <div class="retro-card">
+                <div class="card-header">
+                    <h2>🌟 클래식 아니메 컬렉션</h2>
+                </div>
+                <div class="anime-grid">
+                    <div class="anime-item">
+                        <div class="anime-poster">
+                            <div class="poster-frame">📺</div>
+                            <h3>드래곤볼</h3>
+                            <p>1986년부터 시작된 전설의 작품</p>
+                        </div>
+                    </div>
+                    <div class="anime-item">
+                        <div class="anime-poster">
+                            <div class="poster-frame">⚡</div>
+                            <h3>나루토</h3>
+                            <p>닌자의 세계로 떠나는 모험</p>
+                        </div>
+                    </div>
+                    <div class="anime-item">
+                        <div class="anime-poster">
+                            <div class="poster-frame">🌙</div>
+                            <h3>세일러문</h3>
+                            <p>달의 전사들의 로맨스</p>
+                        </div>
+                    </div>
+                    <div class="anime-item">
+                        <div class="anime-poster">
+                            <div class="poster-frame">🤖</div>
+                            <h3>건담</h3>
+                            <p>거대 로봇의 전쟁 이야기</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="retro-features">
+            <div class="feature-grid">
+                <div class="retro-feature">
+                    <div class="feature-icon">🎵</div>
+                    <h3>J-POP 사운드트랙</h3>
+                    <p>90년대 클래식 J-POP과 아니메 OST를 감상하세요</p>
+                </div>
+                <div class="retro-feature">
+                    <div class="feature-icon">🎨</div>
+                    <h3>레트로 아트워크</h3>
+                    <p>아날로그 느낌의 클래식 아니메 아트 스타일</p>
+                </div>
+                <div class="retro-feature">
+                    <div class="feature-icon">💾</div>
+                    <h3>빈티지 게임</h3>
+                    <p>90년대 아니메 게임의 향수를 느껴보세요</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="retro-cta">
+            <div class="cta-container">
+                <h2>오타쿠의 밤을 시작하세요!</h2>
+                <div class="button-group">
+                    <button class="retro-button primary">시작하기</button>
+                    <button class="retro-button secondary">컬렉션 보기</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="retro-footer">
+        <div class="footer-content">
+            <p>&copy; 2024 흔들리는 오타쿠의 밤. 모든 권리 보유.</p>
+            <div class="social-links">
+                <span>📺</span>
+                <span>🎮</span>
+                <span>📚</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 간단한 인터랙티브 효과
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.anime-item');
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.05) rotateY(5deg)';
+                });
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1) rotateY(0deg)';
+                });
+            });
+
+            // 버튼 클릭 효과
+            const buttons = document.querySelectorAll('.retro-button');
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = 'scale(1)';
+                    }, 150);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
